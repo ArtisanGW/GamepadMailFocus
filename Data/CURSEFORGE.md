@@ -14,7 +14,7 @@ GNU General Public License version 3 (GPLv3)
 
 With the controller UI on, opening the Send Mail tab puts the cursor in the To field. A text field holds the D-pad, so the cursor can't leave it, and the mail can't be closed with B. The only way out is to walk away from the mailbox.
 
-[![Support me on Ko-fi](https://images.weserv.nl/?url=storage.ko-fi.com/cdn/kofi5.png&h=36)](https://ko-fi.com/artisangw)
+[![Support me on Ko-fi](https://raw.githubusercontent.com/ArtisanGW/assets/main/kofi-button.png)](https://ko-fi.com/artisangw)
 
 This addon lets go of the To field as soon as the game focuses it: when the tab opens, and after each mail you send. The D-pad moves the cursor at once. Press A on a field to type in it, as before.
 
