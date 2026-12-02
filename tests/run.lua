@@ -1,4 +1,4 @@
--- Gamepad Mail Focus with stand-ins for the game. From the repo root: luajit tests/run.lua
+-- Gamepad Mail Focus with stand-ins for the game. From the repo root: tests/run.sh (LuaJIT and elune), or luajit tests/run.lua
 local failures = 0
 local function check(condition, message)
     if condition then print("ok   " .. message) else failures = failures + 1; print("FAIL " .. message) end
