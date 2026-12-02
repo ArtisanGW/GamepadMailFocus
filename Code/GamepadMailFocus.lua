@@ -4,7 +4,7 @@
 -- What it does is in Focus.lua.
 local addonName, addon = ...
 
-local function print(message)
+local function printToChat(message)
     DEFAULT_CHAT_FRAME:AddMessage("|cff66bbffGamepad Mail Focus:|r " .. message)
 end
 
@@ -21,6 +21,6 @@ end)
 
 SLASH_GAMEPADMAILFOCUS1 = "/gpmf"
 SlashCmdList.GAMEPADMAILFOCUS = function()
-    print("With a controller, the Send Mail tab no longer holds the D-pad in the To field.")
-    print("Press A on a field to type in it.")
+    printToChat("With a controller, the Send Mail tab no longer holds the D-pad in the To field.")
+    printToChat("Press A on a field to type in it.")
 end
