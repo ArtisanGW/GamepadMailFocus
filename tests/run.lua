@@ -1,4 +1,5 @@
--- Gamepad Mail Focus with stand-ins for the game. From the repo root: tests/run.sh (LuaJIT and elune), or luajit tests/run.lua
+-- Gamepad Mail Focus with stand-ins for the game. From the repo root:
+-- tests/run.sh (LuaJIT and elune), or luajit tests/run.lua
 local failures = 0
 local function check(condition, message)
     if condition then print("ok   " .. message) else failures = failures + 1; print("FAIL " .. message) end
@@ -56,7 +57,7 @@ check(keyboardFocus == nil, "Send Mail opening: To is released")
 SendMailNameEditBox:SetFocus(); resetHooks.SendMailFrame_Reset()
 check(keyboardFocus == nil, "after a sent mail: To is released")
 
--- A field the player chose stays focused: only the game's own autofocus is released.
+-- A field the player chose stays focused: only the game's autofocus is freed.
 SendMailBodyEditBox:SetFocus(); resetHooks.SendMailFrame_Reset()
 check(keyboardFocus == SendMailBodyEditBox, "a field the player chose keeps the focus")
 

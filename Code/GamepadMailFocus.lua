@@ -1,7 +1,5 @@
--- Gamepad Mail Focus
--- A vanilla addon: it uses only the game, never another addon. Its own event
--- frame, slash command (/gpmf) and saved variables (GamepadMailFocusDB).
--- What it does is in Focus.lua.
+-- Gamepad Mail Focus: a vanilla addon, uses only the game. Event frame, /gpmf
+-- and GamepadMailFocusDB; what it does is in Focus.lua.
 local addonName, addon = ...
 
 local function printToChat(message)
